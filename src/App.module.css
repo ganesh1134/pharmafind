@@ -1,0 +1,139 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0 max(1.25rem, calc((100vw - 1180px) / 2));
+  background: rgb(255 255 255 / 92%);
+  border-bottom: 1px solid #e7eeea;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #173b2f;
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+.brandMark {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  color: #fff;
+  background: #1f7657;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 1.3rem;
+}
+
+.navLink {
+  color: #52675d;
+  font-size: 0.9rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.navLink:hover,
+.navLinkActive {
+  color: #1f7657;
+}
+
+.navAction {
+  min-height: 38px;
+  padding: 0.48rem 0.9rem;
+  color: #fff;
+  background: #1f7657;
+  border: 0;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.navAction:hover {
+  background: #185e45;
+}
+
+.navAction:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.content {
+  flex: 1;
+}
+
+.notice {
+  width: min(100% - 2rem, 800px);
+  margin: 2rem auto 0;
+  padding: 0.9rem 1rem;
+  color: #8d392f;
+  background: #fff1ef;
+  border-radius: 10px;
+}
+
+.placeholder {
+  width: min(100% - 2rem, 760px);
+  margin: 6rem auto;
+  padding: 2.5rem;
+  background: #fff;
+  border: 1px solid #e3ebe7;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.placeholder h1 {
+  margin: 0 0 0.7rem;
+  color: #173b2f;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+}
+
+.placeholder p {
+  margin: 0;
+  color: #687a73;
+}
+
+.footer {
+  padding: 1.5rem;
+  color: #78877f;
+  border-top: 1px solid #e7eeea;
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    min-height: 64px;
+    padding: 0 1rem;
+  }
+
+  .navLinks {
+    gap: 0.8rem;
+  }
+
+  .navLink {
+    font-size: 0.82rem;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+  }
+}

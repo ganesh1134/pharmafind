@@ -1,0 +1,277 @@
+.page {
+  width: min(100% - 2rem, 1040px);
+  margin: 3.5rem auto 5rem;
+}
+
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: #268064;
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.header h1 {
+  margin: 0;
+  color: #173b2f;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  letter-spacing: -0.05em;
+}
+
+.header p:last-child {
+  margin: 0.65rem 0 0;
+  color: #687a73;
+}
+
+.address {
+  max-width: 290px;
+  color: #687a73;
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+.panel {
+  overflow: hidden;
+  margin-top: 1.25rem;
+  background: #fff;
+  border: 1px solid #e3ebe7;
+  border-radius: 18px;
+  box-shadow: 0 14px 40px rgb(21 66 49 / 5%);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #edf1ee;
+}
+
+.panelHeader .eyebrow {
+  margin-bottom: 0.3rem;
+}
+
+.panelHeader h2 {
+  margin: 0;
+  color: #173b2f;
+  font-size: 1.08rem;
+}
+
+.addForm {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+  color: #344f44;
+  font-size: 0.87rem;
+  font-weight: 650;
+}
+
+.field span {
+  display: inline;
+  color: #87958e;
+  font-size: 0.76rem;
+  font-weight: 450;
+}
+
+.field input,
+.stockForm input {
+  width: 100%;
+  min-height: 43px;
+  padding: 0.6rem 0.75rem;
+  color: #173b2f;
+  background: #fff;
+  border: 1px solid #cfddd5;
+  border-radius: 9px;
+  font: inherit;
+}
+
+.field input:focus,
+.stockForm input:focus {
+  border-color: #1f7657;
+  outline: 3px solid rgb(58 153 119 / 15%);
+}
+
+.addButton,
+.saveButton,
+.deleteButton {
+  min-height: 42px;
+  padding: 0.6rem 1rem;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.addButton {
+  align-self: end;
+  color: #fff;
+  background: #1f7657;
+  border: 1px solid #1f7657;
+}
+
+.addButton:hover:not(:disabled),
+.saveButton:hover:not(:disabled) {
+  background: #185e45;
+}
+
+.count {
+  display: grid;
+  min-width: 27px;
+  height: 27px;
+  padding: 0 0.4rem;
+  place-items: center;
+  color: #1f7657;
+  background: #eaf6ef;
+  border-radius: 99px;
+  font-size: 0.8rem;
+  font-weight: 750;
+}
+
+.empty {
+  margin: 0;
+  padding: 2.5rem 1.5rem;
+  color: #687a73;
+  text-align: center;
+}
+
+.list {
+  display: grid;
+}
+
+.medicine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.2rem 1.5rem;
+  border-bottom: 1px solid #edf1ee;
+}
+
+.medicine:last-child {
+  border-bottom: 0;
+}
+
+.medicineDetails h3 {
+  margin: 0;
+  color: #173b2f;
+  font-size: 1rem;
+}
+
+.medicineDetails p {
+  margin: 0.35rem 0;
+  color: #687a73;
+  font-size: 0.87rem;
+}
+
+.medicineDetails strong {
+  color: #1f7657;
+  font-size: 0.9rem;
+}
+
+.stockForm {
+  display: flex;
+  align-items: end;
+  gap: 0.55rem;
+}
+
+.stockForm label {
+  display: grid;
+  width: 92px;
+  gap: 0.3rem;
+  color: #687a73;
+  font-size: 0.77rem;
+}
+
+.stockForm input {
+  min-height: 39px;
+  padding: 0.45rem;
+}
+
+.saveButton {
+  color: #fff;
+  background: #1f7657;
+  border: 1px solid #1f7657;
+}
+
+.deleteButton {
+  color: #8d392f;
+  background: #fff;
+  border: 1px solid #e9c9c4;
+}
+
+.deleteButton:hover:not(:disabled) {
+  background: #fff1ef;
+}
+
+.addButton:disabled,
+.saveButton:disabled,
+.deleteButton:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.error,
+.notice {
+  margin: 0 0 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 9px;
+}
+
+.error {
+  color: #8d392f;
+  background: #fff1ef;
+}
+
+.notice {
+  color: #1f7657;
+  background: #eaf6ef;
+}
+
+@media (max-width: 720px) {
+  .header,
+  .medicine {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .address {
+    max-width: none;
+    text-align: left;
+  }
+
+  .stockForm {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .stockForm label {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .stockForm button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 540px) {
+  .addForm {
+    grid-template-columns: 1fr;
+  }
+}
